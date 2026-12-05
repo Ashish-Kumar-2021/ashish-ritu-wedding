@@ -1,0 +1,25 @@
+{
+  "name": "ashish-ritu-cards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --preview",
+    "dev": "node build.mjs && node serve.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "tailwindcss": "^4.3.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
